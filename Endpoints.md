@@ -23,8 +23,7 @@ See also: https://wiki.vg/Mojang_API#UUID_-.3E_Profile_.2B_Skin.2FCape
 
 # Authorizing for skin uploads
 
-Any uploads needs to be authorized as a premium Mojang account. To do this,
- call the following endpoints.
+Any uploads needs to be authorized as a premium Mojang account. To do this, call the following endpoints. A current Mojang access token will be required. Don't worry, your sign-in name, password, nor access token are not sent to anyone but Mojang.
 
 ## Auth Handshake
 **Endpoint:** `POST /auth/handshake`
