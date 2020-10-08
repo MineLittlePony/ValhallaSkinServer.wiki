@@ -1,11 +1,13 @@
 The server takes some inspiration from Mojang's server API. Here is a list of
  the current endpoints on the server.
 
+The current API spec can be found here. https://skins.minelittlepony-mod.com/api/v1/
+
 Unless otherwise specified, the response type for each endpoint is JSON.
 
 # Fetching skins
 
-**Endpoint:** `GET /user/[uuid]`  
+**Endpoint:** `GET /api/v1/user/[uuid]`  
 **Parameters:** None
 
 **Response**
@@ -26,7 +28,7 @@ See also: https://wiki.vg/Mojang_API#UUID_-.3E_Profile_.2B_Skin.2FCape
 Any uploads needs to be authorized as a premium Mojang account. To do this, call the following endpoints. A current Mojang access token will be required. Don't worry, your sign-in name, password, nor access token are not sent to anyone but Mojang.
 
 ## Auth Handshake
-**Endpoint:** `POST /auth/handshake`
+**Endpoint:** `POST /api/v1/auth/handshake`
 
 **Form Data**
 
@@ -53,7 +55,7 @@ See [Authentication](https://wiki.vg/Protocol_Encryption#Authentication) for mor
 
 ## Auth Response
 
-**Endpoint:** `POST /auth/response`
+**Endpoint:** `POST /api/v1/auth/response`
 
 **Form Data:**
 
@@ -75,7 +77,7 @@ These endpoints require an `Authorization` header containing the access token re
 
 ## Change Skin
 
-**Endpoint:** `POST /user/[uuid]/[type]`
+**Endpoint:** `POST /api/v1/user/[uuid]/[type]`
 
 **Form Data**:
 
@@ -92,7 +94,7 @@ These endpoints require an `Authorization` header containing the access token re
 
 ## Upload Skin
 
-**Endpoint:** `PUT /user/[uuid]/[type]`
+**Endpoint:** `PUT /api/v1/user/[uuid]/[type]`
 
 **Form Data:**
 
@@ -109,7 +111,7 @@ These endpoints require an `Authorization` header containing the access token re
 
 ## Clear Skin
 
-**Endpoint:** `DELETE /user/[uuid]/[type]`
+**Endpoint:** `DELETE /api/v1/user/[uuid]/[type]`
 
 **Form Data:** None
 
